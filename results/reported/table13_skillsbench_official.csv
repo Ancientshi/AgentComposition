@@ -1,0 +1,6 @@
+ranker,top1_reward_pct,bootstrap_low_pct,bootstrap_high_pct,ndcg_at_3_pct,all_concordance_pct,same_concordance_pct,both_concordance_pct,spearman
+Random,41.9,28.4,56.2,,50.0,50.0,50.0,0.00
+Backbone prior,45.2,26.9,63.5,67.3,56.4,50.0,66.2,0.16
+Skill prior,49.0,35.2,63.2,81.9,61.6,68.0,56.8,0.29
+Stage 1+2 critic,54.0,36.5,69.8,82.1,69.8,72.0,73.0,0.36
+Oracle,72.1,57.8,84.8,100.0,100.0,100.0,100.0,

@@ -1,0 +1,7 @@
+task,runs,ours_passes,rag_passes,ours_judge,rag_judge,ours_tokens_k,rag_tokens_k,fixed_runs,fixed_ours_passes,fixed_rag_passes,fixed_ours_judge,fixed_rag_judge
+travel-planning,1,1,1,8.0,7.5,205,417,3,0,0,5.80,5.17
+dialogue-parser,1,1,1,10.0,10.0,76,342,3,3,2,10.00,9.03
+invoice-fraud-detection,1,1,0,10.0,8.0,118,135,3,3,0,10.00,8.67
+bike-rebalance,1,0,0,5.0,0.0,688,569,3,0,0,4.50,3.17
+software-dependency-audit,1,1,1,10.0,10.0,47,129,3,3,3,9.83,9.33
+All tasks,5,4,3,8.6,7.1,1134,1593,15,9,5,8.03,7.07

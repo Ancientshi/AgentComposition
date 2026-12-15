@@ -1,0 +1,5 @@
+bundle,critic_raw,completion,correctness,constraints
+S,-5.55859375,2,2.5,2
+SD,0.1138916015625,4,3,2
+SN,1.4169921875,4,4,2
+SDN,3.14453125,4,3.5,2

@@ -1,0 +1,4 @@
+split,queries,configurations,from_old_train,from_old_valid,from_old_test
+train,5022,12180,4455,490,77
+valid,627,1507,557,58,12
+test,629,1514,556,68,5

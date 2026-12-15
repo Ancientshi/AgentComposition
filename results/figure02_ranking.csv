@@ -1,0 +1,4 @@
+panel_id,method,queries,rank_1,rank_2,rank_3,rank_4,rank_5,rank_6,rank_7,rank_8,rank_9,rank_10,oracle_score,spearman_queries,mean_spearman,stage3_pooled_pearson,pairs_all,agreement_all_pct,pairs_0.5_to_lt2,agreement_0.5_to_lt2_pct,pairs_2_to_lt4,agreement_2_to_lt4_pct,pairs_4_to_lt6,agreement_4_to_lt6_pct,pairs_ge6,agreement_ge6_pct
+A,Generator,200,7.5200,6.8300,7.0800,7.2525,7.0200,8.1625,7.5275,7.3000,6.4325,8.1500,9.3775,196,-0.1434,,6658,43.1,2931,43.6,1785,36.0,606,35.1,1336,55.0
+D,Stage 1+2,200,8.2975,8.1900,7.4925,6.7325,6.3850,6.6125,6.8350,7.3525,7.3475,8.0300,9.3775,196,0.1351,,6658,55.8,2931,55.8,1785,58.6,606,57.8,1336,51.0
+E,Stage 1+2+3,200,8.7275,8.4425,8.3625,7.6275,7.5150,7.6775,7.5950,7.1225,6.1800,4.0250,9.3775,196,0.3898,0.4700,6658,68.0,2931,57.5,1785,65.7,606,76.2,1336,90.2

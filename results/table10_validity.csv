@@ -1,0 +1,5 @@
+dataset,decoding,queries,valid_pct,incomplete_pct,malformed_pct,unknown_name_pct,valid_empty_bundles,same_config_pairs,same_config_pct
+AgentSelect,free,629,99.8,0.0,0.0,0.2,0,608,96.7
+AgentSelect,constrained,629,100.0,0.0,0.0,0.0,0,608,96.7
+SkillsBench,free,78,48.7,3.8,43.6,3.8,6,31,39.7
+SkillsBench,constrained,78,100.0,0.0,0.0,0.0,0,31,39.7

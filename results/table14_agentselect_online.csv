@@ -1,0 +1,4 @@
+method,queries,score,completion,correctness,constraints,score_ge8_pct,answers,mean_turns,mean_seconds,tokens_k,estimated_cost_cny
+Bundle-Ret,25,7.1,2.58,2.86,1.66,48,22,3.96,106.2,257.6,0.62
+Kimi,25,7.4,2.82,3.0,1.58,56,23,3.04,72.1,231.4,0.38
+Ours,25,8.72,3.32,3.52,1.88,72,25,3.04,74.8,283.2,

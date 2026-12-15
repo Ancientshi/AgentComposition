@@ -1,0 +1,7 @@
+file,rows,traces,recorded,steps,not_executed,no_trace
+table14_agentselect_online.jsonl,300,298,298,1586,0,0
+figure02_pool.jsonl,5060,5060,5060,12773,0,0
+figure02_top1.jsonl,1600,1140,1137,3158,3,0
+table12_skillsbench_online.jsonl,11,11,11,189,0,0
+table13_skillsbench_official.jsonl,254,254,0,0,0,254
+figure08_bundle.jsonl,4,4,4,8,0,0

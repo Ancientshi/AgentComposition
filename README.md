@@ -1,61 +1,46 @@
 # AgentComposition
 
-## 🌐 [Project Page](https://atlas-k7m4q9.vercel.app/)
+**What Does an Agent Need? Bundle-Aware Agent Resource Composition**
 
-This repository contains the implementation of AgentComposition: retrieval-grounded generation of model, tool, and skill bundles for a target task. It includes generator supervised fine-tuning (SFT), two-stage bundle critic training, constrained search, retrieval methods, baselines, and evaluation scripts.
+Given a task and a resource catalog, the generator proposes combinations of a language model, tools and skills. An optional critic ranks the completed configurations.
 
-## Start here
+## Inspect an execution
 
-- [Method and source map](docs/CODE_MAP.md): where the generator, search, critic, retrieval, and evaluation are implemented.
-- [Training](docs/TRAINING.md): generator SFT and critic stage 1 → stage 2.
-- [Experiments](docs/EXPERIMENTS.md): main experiments, structural ablations, domain generalization, end-to-end evaluation, and case study.
-- [Data layout](datasets/README.md): empty dataset directories and required private inputs.
-- [Environment](docs/ENVIRONMENT.md): historical runtime and configurable paths/services.
-- [Evaluation notes](docs/REVIEW_SCOPE.md): experiment versions, scoring quantities, and data provenance.
+Open [online_runs.csv](results/online_runs.csv) to find a query, its available tools and the order of recorded events. To see arguments, observations, answers and scores, open [viewer.html](scripts/viewer.html) locally and select the JSONL files in [records/traces](records/traces/). Start with `table14_agentselect_online.jsonl` and search for `e109`.
 
-## Repository layout
+To create a single offline HTML file instead, run `python scripts/view_traces.py`. The [coverage table](results/trace_coverage.csv) shows which experiments have step logs. Simulator outputs, native execution and validation events are labeled separately.
 
-```text
-agentcomposition/      shared paths and command catalogue
-configs/               explicit review/run entries
-training/generator/    label preparation, compact context, and generator SFT
-training/critic/       stage1 teacher supervision; stage2 reference refinement
-models/                bundle scoring architecture and EasyRec integration
-inference/             constrained tree search and Cartesian reranking
-retrieval/             component retrieval and collaborative-filtering models
-baselines/             retrieval, text-to-bundle, RAG, and diffusion baselines
-evaluation/            original ranked-recall evaluators
-experiments/           ablations, generalization, execution, and case study
-services/critic/       critic serving interface
-data_preparation/      retrieval-grounded supervision construction
-datasets/              input layout
-checkpoints/           model and adapter paths
-outputs/               runtime outputs
-docs/                  method and experiment guides
-```
+## Check the results
 
-## Inspect an experiment
-
-From the source checkout, use Python 3.11 or later:
+From the repository root, run the following command with Python 3.11 or later. It uses only the standard library and works offline.
 
 ```bash
+python scripts/rebuild.py --check
+```
+
+This checks the links between traces and scores, rebuilds 19 CSVs in a temporary directory and compares them with [results](results/). To update the CSVs after changing the [records](records/), run `python scripts/rebuild.py`.
+
+| Experiment | Results from records |
+| --- | --- |
+| Reference recovery | [AgentSelect](results/table02_agentselect.csv) · [SkillsBench](results/table03_skillsbench.csv) |
+| AgentSelect-Exec | [Top choice](results/figure02_top1.csv) · [Ranking](results/figure02_ranking.csv) · [Token usage](results/table05_tokens.csv) |
+| Transfer and decoding | [BFCL and SWE](results/table04_transfer.csv) · [Few-shot learning](results/figure03_learning.csv) · [Validity](results/table10_validity.csv) |
+| Online execution | [SkillsBench](results/table12_skillsbench_online.csv) · [AgentSelect](results/table14_agentselect_online.csv) · [Top ten](results/figure07_agentselect_ranks.csv) |
+| Official runs and case study | [SkillsBench ranking](results/table13_skillsbench_official.csv) · [Bundle effects](results/figure08_bundle.csv) |
+
+**AgentSelect split.** The archived generator saw 556 of the 629 test queries during training. The [reconstructed split](results/agentselect_split.csv) keeps all 629 test queries and separates training and validation. The historical scores still describe the old checkpoint. See the [coverage notes](results/README.md) for sample counts and the distinction between run summaries and [paper values](results/reported/).
+
+## Use the AgentSelect data
+
+The [public dataset](agentselect/) includes 5,022 training, 627 validation and 629 test queries. It preserves the split membership and masks potentially sensitive text. [Training and evaluation instructions](agentselect/README.md) explain how to unpack the tokenized examples and choose a scoring protocol. The public prompts use an offline lexical retriever. The archived results predate this data release.
+
+## Try the code
+
+```bash
+cd code
+python -m agentcomposition.predict --example
 python -m agentcomposition --list
 python -m agentcomposition generator_sft
-python -m agentcomposition critic_stage1_train
-python -m agentcomposition critic_stage2_train
-python -m agentcomposition main
-python -m agentcomposition structural
-python -m agentcomposition domain_frozen
-python -m agentcomposition end_to_end
-python -m agentcomposition case_study
 ```
 
-By default, each command prints its entry point and required inputs. Supply the corresponding data, models, and services, then add `--execute` to run it.
-
-```bash
-python -m pip install -r requirements-experiments.txt
-python -m pip install -e .
-# Set paths/services using .env.example as a reference.
-# After configuring the experiment inputs:
-python -m agentcomposition main --execute
-```
+These commands check a synthetic example, list recipes and preview a training command. The [code guide](code/README.md) covers prediction, scoring and training. The [split guide](code/training/generator/README.md) explains how to rebuild the 629-query partition from the original source files. The release excludes model weights, unfiltered source data, system prompts, raw API traffic and caches.

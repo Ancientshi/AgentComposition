@@ -1,0 +1,2 @@
+epoch,validation_loss,validation_top1,validation_pairwise_pct
+4,0.7618942211188797,8.778301886792454,68.3604096956482

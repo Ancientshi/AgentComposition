@@ -1,0 +1,3 @@
+method,initial_validation_loss,figure_step,validation_loss_at_figure_step,lowest_loss_step,lowest_validation_loss
+Ours,0.6480422811694125,12,0.3283247474453643,28,0.2875182007781716
+Llama,1.5580692294571135,40,0.29827101217566904,40,0.29827101217566904

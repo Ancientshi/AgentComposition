@@ -1,0 +1,43 @@
+{
+  "version": "compact-context-v1",
+  "edition": "agentselect-629-redacted-v1",
+  "split_assignment_sha256": "276fe1ebef2fec3ea15502a6a59f140b6796a8d41fa4597d9a7c19c5823b53f0",
+  "test_manifest": "test_manifest.frozen.jsonl",
+  "test_manifest_sha256": "eb9c4abdb3898e364e843a79f0156cac75ebc6a1832212681a68daabe8dc4ec7",
+  "test_samples": 629,
+  "tokenizer": "Meta-Llama-3-8B",
+  "tokenizer_vocab_sha256": "82996e5b5af3671dfa18922373bd898d5dce267d185176d1569abe70fec4b333",
+  "tokenizer_file_sha256": "e134af98b985517b4f068e3755ae90d4e9cd2d45d328325dc503f1c6b2d06cc7",
+  "catalog_source_sha256": "1769f61e512bc279631c6ca8eeacdbe6dd08fe4a3ec0988b2f7c11db09cf7eaf",
+  "retrieval": "Offline TF-IDF using masked queries and profiles. Training neighbors exclude self. Only training inventories include supervised positives.",
+  "budgets": {
+    "prompt": 6144,
+    "sequence": 8192,
+    "max_tools": 6
+  },
+  "outputs_sha256": {
+    "train": "4fc895b7d57146be0765c33912bb1098e1fbc4eee1ec82358f234a461250c692",
+    "valid": "39128df6c7aec3bc251e655e5679a4449f408963ed8e9ed1a392927b800a0bc1",
+    "test_inputs": "2699bdd5717fe85cb6e7198e60de9212e6dc638b1eb32549617d3ad6f27687f1"
+  },
+  "stats": {
+    "train": {
+      "queries": 5022,
+      "max_prompt_tokens": 3417,
+      "pairs": 12180,
+      "reachable_pairs": 12180,
+      "max_sequence_tokens": 3445
+    },
+    "valid": {
+      "queries": 627,
+      "max_prompt_tokens": 2736,
+      "pairs": 1507,
+      "reachable_pairs": 787,
+      "max_sequence_tokens": 2784
+    },
+    "test": {
+      "queries": 629,
+      "max_prompt_tokens": 2974
+    }
+  }
+}

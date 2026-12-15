@@ -1,0 +1,8 @@
+method,tools_from,backbones_from
+Component-Ret,semantic retrieval,CF ranking
+PORTS,LLM-aligned dense retrieval,CF ranking
+AnyTool,hierarchical API retrieval,CF ranking
+RouteLLM,semantic retrieval,MF router
+ToolGen,generated tool sequence,CF ranking
+ToolWeaver,generated hierarchical tool codes,CF ranking
+Ours,joint generation,joint generation

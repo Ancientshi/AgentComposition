@@ -1,0 +1,5 @@
+bundle,critic_logit,judge_score
+S,-5.56,6.5
+S+D,0.11,9.0
+S+N,1.42,10.0
+S+D+N,3.14,9.5

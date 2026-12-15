@@ -1,0 +1,5 @@
+method,step,RDCR@10,RDCP@10
+Ours,0,21.28,23.17
+Llama,0,5.04,2.88
+Ours,12,48.87,41.70
+Llama,40,38.95,30.22

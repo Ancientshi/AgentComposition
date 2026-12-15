@@ -1,0 +1,6 @@
+method,target_training,BFCL_top1_pct,BFCL_RDCR_pct,BFCL_RDCP_pct,SWE_top1_pct,SWE_RDCR_pct,SWE_RDCP_pct
+RAG-Qwen3.8-27B,no,88.64,92.75,92.75,76.85,71.70,71.00
+Generator Rank,no,72.73,90.04,90.04,75.01,71.43,70.71
+Critic Rank,no,90.91,93.56,93.56,73.79,70.21,70.34
+Generator Rank,yes,90.91,95.68,95.68,77.24,70.68,70.48
+Critic Rank,yes,93.18,97.02,97.02,77.13,70.10,70.73

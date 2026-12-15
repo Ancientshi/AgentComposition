@@ -1,0 +1,5 @@
+role,model,input_tokens,output_tokens,total_tokens
+backbone,18 LLMs,19777574,4413132,24190706
+simulator,GPT-5.6-Luna,12870440,1622589,14493029
+judge,GPT-5.6-Terra,10206606,1496896,11703502
+total,,42854620,7532617,50387237

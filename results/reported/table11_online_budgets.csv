@@ -1,0 +1,3 @@
+dataset,queries,backbones,endpoints,skills,max_components,max_turns,max_tool_calls,max_output_tokens
+AgentSelect,25,14,66,16,6,12,24,4000
+SkillsBench,5,14,66,16,10,24,48,6000

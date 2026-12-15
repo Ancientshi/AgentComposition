@@ -1,0 +1,4 @@
+method,score,completion,correctness,constraints,score_ge8_pct,answers,mean_turns,mean_seconds,tokens_k,estimated_cost_cny
+Bundle-Ret,7.10,2.58,2.86,1.66,48,22,3.96,106.2,257.6,0.62
+RAG-Qwen3.8-27B,7.40,2.82,3.00,1.58,56,23,3.04,72.1,231.4,0.86
+Ours,8.72,3.32,3.52,1.88,72,25,3.04,42.2,180.6,0.50

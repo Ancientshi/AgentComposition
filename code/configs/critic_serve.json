@@ -1,0 +1,20 @@
+{
+  "name": "critic_serve",
+  "category": "services",
+  "commands": [
+    [
+      "${PYTHON}",
+      "services/critic/serve.py",
+      "--checkpoint-dir",
+      "checkpoints/bundle_critic_reference_v4",
+      "--port",
+      "8015",
+      "--base-model",
+      "${EASYREC_MODEL}"
+    ]
+  ],
+  "requires": [
+    "checkpoints/bundle_critic_reference_v4/best_critic.pt",
+    "EASYREC_MODEL"
+  ]
+}

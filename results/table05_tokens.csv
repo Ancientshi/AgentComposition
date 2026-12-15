@@ -1,0 +1,9 @@
+scope,runs,role,input_tokens,output_tokens,total_tokens
+full_collection,5070,backbone,19777574,4413132,24190706
+full_collection,5070,simulator,12870440,1622589,14493029
+full_collection,5070,judge,10206606,1496896,11703502
+full_collection,5070,total,42854620,7532617,50387237
+retained_split,5060,backbone,19759323,4410594,24169917
+retained_split,5060,simulator,12869835,1622425,14492260
+retained_split,5060,judge,10196406,1495055,11691461
+retained_split,5060,total,42825564,7528074,50353638

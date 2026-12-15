@@ -1,0 +1,7 @@
+dataset,method,target_training,queries,top1_pct,RDCR@10_pct,RDCP@10_pct
+BFCL,RAG-Qwen3.8-27B,no,44,88.64,92.75,92.75
+BFCL,Generator Rank,no,44,72.73,90.03,90.03
+BFCL,Critic Rank,no,44,90.91,93.56,93.56
+SWE-Skills-Bench,RAG-Qwen3.8-27B,no,230,76.85,71.70,71.00
+SWE-Skills-Bench,Generator Rank,no,230,75.01,71.43,70.71
+SWE-Skills-Bench,Critic Rank,no,230,73.79,70.21,70.34

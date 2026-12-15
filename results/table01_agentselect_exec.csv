@@ -1,0 +1,4 @@
+split,queries,configurations,mean_score
+train,200,2000,7.4320
+validation,106,1060,7.3406
+test,200,2000,7.3275

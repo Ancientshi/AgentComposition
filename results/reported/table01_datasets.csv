@@ -1,0 +1,6 @@
+dataset,train_queries,validation_queries,test_queries,train_pairs,validation_pairs,test_pairs
+AgentSelect,5022,627,629,12180,1507,1514
+AgentSelect-Exec,200,106,200,2000,1060,2000
+SkillsBench,19,,78,109,,506
+BFCL,161,35,44,2898,630,792
+SWE-Skills-Bench,690,60,230,5520,480,1840

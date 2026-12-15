@@ -1,0 +1,50 @@
+{
+  "version": "agentselect-629-redacted-v1",
+  "seed": 42,
+  "source_assignment_sha256": "df3062fc0474316984a4b1fd9965a5e49ea45176ee35bc38a5b0e71676b3df33",
+  "assignment_sha256": "276fe1ebef2fec3ea15502a6a59f140b6796a8d41fa4597d9a7c19c5823b53f0",
+  "splits": {
+    "train": {
+      "queries": 5022,
+      "pairs": 12180,
+      "masked_queries": 1483
+    },
+    "valid": {
+      "queries": 627,
+      "pairs": 1507,
+      "masked_queries": 178
+    },
+    "test": {
+      "queries": 629,
+      "pairs": 1514,
+      "masked_queries": 175
+    }
+  },
+  "overlap_checks": {
+    "train__valid": {
+      "query_overlap": 0,
+      "normalized_query_overlap": 0,
+      "first_turn_overlap": 0,
+      "released_qid_overlap": 0
+    },
+    "train__test": {
+      "query_overlap": 0,
+      "normalized_query_overlap": 0,
+      "first_turn_overlap": 0,
+      "released_qid_overlap": 0
+    },
+    "valid__test": {
+      "query_overlap": 0,
+      "normalized_query_overlap": 0,
+      "first_turn_overlap": 0,
+      "released_qid_overlap": 0
+    }
+  },
+  "files": {
+    "train.jsonl": "8de764561ddf9c553ff4e7415a0aa39cb4a1b04d731880ed45cf06170d2edec0",
+    "valid.jsonl": "555dc3d9b97ab9300de69d2d24f9d49afb54bcbe72178db37acd07730242025f",
+    "test_manifest.frozen.jsonl": "eb9c4abdb3898e364e843a79f0156cac75ebc6a1832212681a68daabe8dc4ec7",
+    "test_references.jsonl": "3ad3a92475ec719d0c0032ff7ce078fd6bc58e5b28b0c435e71ea24507ba33a3",
+    "test_references_single.jsonl": "ac1597cd9d8dae5dbfffdc19d2537c77aede36c14543b5be64a0467557782021"
+  }
+}

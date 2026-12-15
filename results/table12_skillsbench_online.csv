@@ -1,0 +1,37 @@
+basis,task,method,setting,runs,passes,pass_pct,judge_mean,tokens_k
+original,travel-planning,Ours,recommended,1,1,100.0,7.5,205
+original,travel-planning,RAG-Qwen3.8-27B,recommended,1,1,100.0,8.0,417
+original,dialogue-parser,Ours,recommended,1,0,0.0,0.0,317
+original,dialogue-parser,RAG-Qwen3.8-27B,recommended,1,1,100.0,10.0,342
+original,invoice-fraud-detection,Ours,recommended,1,1,100.0,10.0,118
+original,invoice-fraud-detection,RAG-Qwen3.8-27B,recommended,1,0,0.0,8.0,135
+original,bike-rebalance,Ours,recommended,1,0,0.0,5.0,688
+original,bike-rebalance,RAG-Qwen3.8-27B,recommended,1,0,0.0,0.0,569
+original,software-dependency-audit,Ours,recommended,1,1,100.0,10.0,47
+original,software-dependency-audit,RAG-Qwen3.8-27B,recommended,1,1,100.0,10.0,129
+original,All tasks,Ours,recommended,5,3,60.0,6.5,1375
+original,All tasks,RAG-Qwen3.8-27B,recommended,5,3,60.0,7.2,1593
+with_rerun,travel-planning,Ours,recommended,1,1,100.0,7.5,205
+with_rerun,travel-planning,RAG-Qwen3.8-27B,recommended,1,1,100.0,8.0,417
+with_rerun,dialogue-parser,Ours,recommended,1,1,100.0,10.0,76
+with_rerun,dialogue-parser,RAG-Qwen3.8-27B,recommended,1,1,100.0,10.0,342
+with_rerun,invoice-fraud-detection,Ours,recommended,1,1,100.0,10.0,118
+with_rerun,invoice-fraud-detection,RAG-Qwen3.8-27B,recommended,1,0,0.0,8.0,135
+with_rerun,bike-rebalance,Ours,recommended,1,0,0.0,5.0,688
+with_rerun,bike-rebalance,RAG-Qwen3.8-27B,recommended,1,0,0.0,0.0,569
+with_rerun,software-dependency-audit,Ours,recommended,1,1,100.0,10.0,47
+with_rerun,software-dependency-audit,RAG-Qwen3.8-27B,recommended,1,1,100.0,10.0,129
+with_rerun,All tasks,Ours,recommended,5,4,80.0,8.5,1134
+with_rerun,All tasks,RAG-Qwen3.8-27B,recommended,5,3,60.0,7.2,1593
+summary_export,travel-planning,Ours,recommended,1,1,100.0,8.0,205
+summary_export,travel-planning,RAG-Qwen3.8-27B,recommended,1,1,100.0,7.5,417
+summary_export,dialogue-parser,Ours,recommended,1,1,100.0,10.0,76
+summary_export,dialogue-parser,RAG-Qwen3.8-27B,recommended,1,1,100.0,10.0,342
+summary_export,invoice-fraud-detection,Ours,recommended,1,1,100.0,10.0,118
+summary_export,invoice-fraud-detection,RAG-Qwen3.8-27B,recommended,1,0,0.0,8.0,135
+summary_export,bike-rebalance,Ours,recommended,1,0,0.0,5.0,688
+summary_export,bike-rebalance,RAG-Qwen3.8-27B,recommended,1,0,0.0,0.0,569
+summary_export,software-dependency-audit,Ours,recommended,1,1,100.0,10.0,47
+summary_export,software-dependency-audit,RAG-Qwen3.8-27B,recommended,1,1,100.0,10.0,129
+summary_export,All tasks,Ours,recommended,5,4,80.0,8.6,1134
+summary_export,All tasks,RAG-Qwen3.8-27B,recommended,5,3,60.0,7.1,1593

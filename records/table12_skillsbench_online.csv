@@ -1,0 +1,12 @@
+task,method,run,backbone,skills,verifier_pass,completion,correctness,constraints,score,input_tokens,output_tokens,summary_export_correctness,summary_export_score
+travel-planning,Ours,original,Qwen3.8-27B,scip-opt; routing-subtour-elimination; pdf; search-driving-distance; fuzzy-match; search-restaurants; xlsx; search-accommodations; logistics-rules-to-optimization,1,4,2.5,1,7.5,199536,5478,3,8
+travel-planning,RAG-Qwen3.8-27B,original,DeepSeek-V4-Pro,search-cities; search-accommodations; search-restaurants; search-attractions; search-driving-distance; pdf,1,4,3,1,8,408245,8980,2.5,7.5
+dialogue-parser,Ours,original,Qwen3.8-27B,dialogue-graph; pdf; xlsx; logistics-rules-to-optimization,0,0,0,0,0,312217,5210,,
+dialogue-parser,RAG-Qwen3.8-27B,original,DeepSeek-V4-Pro,dialogue-graph,1,4,4,2,10,337026,5155,4,10
+invoice-fraud-detection,Ours,original,Qwen3.8-27B,pdf; xlsx; search-accommodations; logistics-rules-to-optimization,1,4,4,2,10,116192,1673,4,10
+invoice-fraud-detection,RAG-Qwen3.8-27B,original,DeepSeek-V4-Pro,pdf; xlsx; fuzzy-match,0,3.5,3.5,1,8.0,130701,4628,3.5,8
+bike-rebalance,Ours,original,Qwen3.8-27B,logistics-rules-to-optimization,0,3.0,2.0,0.0,5.0,645399,42718,2,5
+bike-rebalance,RAG-Qwen3.8-27B,original,DeepSeek-V4-Pro,scip-opt; search-driving-distance; fuzzy-match; xlsx; pdf,0,0,0,0,0,533167,36053,0,0
+software-dependency-audit,Ours,original,Qwen3.8-27B,trivy-offline-vulnerability-scanning; cvss-score-extraction; vulnerability-csv-reporting,1,4,4,2,10,45561,1392,4,10
+software-dependency-audit,RAG-Qwen3.8-27B,original,DeepSeek-V4-Pro,trivy-offline-vulnerability-scanning; cvss-score-extraction; vulnerability-csv-reporting,1,4,4,2,10,126587,2564,4,10
+dialogue-parser,Ours,rerun,Qwen3.8-27B,dialogue-graph; pdf; xlsx; logistics-rules-to-optimization,1,4,4,2,10,73261,2357,4,10
